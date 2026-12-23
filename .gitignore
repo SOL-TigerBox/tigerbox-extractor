@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== tigerbox 프로젝트 추가 =====
+
+# 환경변수 (.env.local, .env.prod 등 변형까지). 예시 파일은 공유
+.env.*
+!.env.example
+
+# GCP 서비스 계정 키 (Vertex AI, Document AI, Gmail API 인증용)
+*service-account*.json
+*credentials*.json
+gcp-key*.json
+
+# 기업 제공 샘플·정답 데이터 (레포에 올리지 않음)
+data/
+samples/
+
+# 정확도 측정 결과물
+eval_results/
+
+# OS·에디터
+.DS_Store
+.idea/
+.vscode/
