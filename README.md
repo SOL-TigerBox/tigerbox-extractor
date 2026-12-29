@@ -33,3 +33,11 @@ uv run --locked pytest -q
 
 `app/main.py`가 진입점이며 `tests/test_health.py`에서 상태 코드와 JSON을 확인합니다.
 의존성 변경 시 `pyproject.toml`과 `uv.lock`을 함께 갱신하세요. 가상환경, IDE 설정, 인증 정보, 기업 제공 자료는 커밋하지 않습니다.
+
+## 문서
+
+- [개발 컨벤션](docs/development-conventions.md): 작업 종류, 커밋, PR, 이슈, 네이밍, 보안
+- [Git 워크플로](docs/git-workflow.md): 브랜치, 머지 방식, 레포 설정
+- [추출 서버 구조](docs/extractor-structure.md): 연동 구조, 패키지 구조, 미정 항목
+
+개발 컨벤션과 Git 워크플로는 `tigerbox-server`와 **같은 내용**으로 둡니다. 한쪽을 고치면 다른 쪽도 같이 고쳐 주세요.

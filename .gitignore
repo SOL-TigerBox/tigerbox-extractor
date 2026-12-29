@@ -244,3 +244,10 @@ eval_results/
 .DS_Store
 .idea/
 .vscode/
+
+# 키 파일, 엑셀 원본 (tigerbox-server와 동일하게 차단)
+*.pem
+*.key
+*.xlsx
+*.xls
+!docs/**/*.xlsx
