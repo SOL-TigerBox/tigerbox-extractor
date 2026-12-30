@@ -25,6 +25,10 @@ def test_email_with_multiple_attachments():
     writer.write(pdf)
     workbook = Workbook()
     workbook.active.append(["container", 2])
+    for state in ("hidden", "veryHidden"):
+        sheet = workbook.create_sheet(state)
+        sheet.sheet_state = state
+        sheet.append(["skip-this-cell"])
     workbook.create_sheet("next").append(["sample"])
     workbook.save(xlsx)
     workbook.close()
@@ -40,6 +44,8 @@ def test_email_with_multiple_attachments():
     assert result.files[0].text == result.files[1].text == ""
     assert "container\t2" in result.files[2].text
     assert "next" in result.files[2].text
+    assert "hidden" not in result.files[2].text.lower()
+    assert "skip-this-cell" not in result.files[2].text
     assert prepare_input("KAKAO", files=files[:1]).files[0] == result.files[0]
 
 

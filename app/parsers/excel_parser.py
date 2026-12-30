@@ -26,6 +26,8 @@ def parse_excel(data: bytes) -> str:
     try:
         count = 0
         for sheet in workbook.worksheets:
+            if sheet.sheet_state != "visible":
+                continue
             writer.writerow(["sheet", sheet.title])
             sheet.reset_dimensions()
             for row in sheet.iter_rows(values_only=True):
