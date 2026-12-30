@@ -2,7 +2,14 @@
 name = "tigerbox-extractor"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
-dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.34,<1"]
+dependencies = [
+    "defusedxml>=0.7.1",
+    "fastapi>=0.115,<1",
+    "openpyxl>=3.1.5",
+    "pillow>=13.0.0",
+    "pypdf>=7.4.2",
+    "uvicorn>=0.34,<1",
+]
 
 [dependency-groups]
 dev = [
